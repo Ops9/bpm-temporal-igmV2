@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+# Shell scripts must be LF for the Codespaces Linux container
+*.sh text eol=lf
+
+# Binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary

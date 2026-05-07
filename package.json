@@ -1,0 +1,28 @@
+{
+  "name": "bpm-temporal-igm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Temporal-backed deterministic BPM engine + HITL inbox + monitoring (IGM KYC/NIGO demo)",
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "packageManager": "pnpm@9.12.0",
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail -n temporal,worker,inbox -c blue,green,magenta \"pnpm temporal\" \"pnpm worker:wait\" \"pnpm inbox:wait\"",
+    "temporal": "temporal server start-dev --ui-port 8233 --log-level warn --search-attribute caseId=Keyword --search-attribute pendingHumanTask=Bool --search-attribute kycStage=Keyword",
+    "worker:wait": "wait-on tcp:7233 && pnpm --filter @bpm/worker run dev",
+    "inbox:wait": "wait-on tcp:7233 && pnpm --filter @bpm/inbox run dev",
+    "build": "pnpm -r run build",
+    "typecheck": "pnpm -r run typecheck",
+    "test": "pnpm -r run test",
+    "seed": "wait-on tcp:7233 && pnpm --filter @bpm/worker run seed",
+    "replay": "pnpm --filter @bpm/worker run replay"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "concurrently": "^9.0.1",
+    "typescript": "^5.6.2",
+    "wait-on": "^8.0.1"
+  }
+}

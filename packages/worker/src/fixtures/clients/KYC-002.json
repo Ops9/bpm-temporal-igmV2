@@ -1,0 +1,13 @@
+{
+  "caseId": "KYC-002",
+  "clientId": "C-1002",
+  "requestedBy": "advisor.bob@igm.example",
+  "reason": "TRIGGER_EVENT",
+  "_profile": {
+    "legalName": "Bohdan Lysenko",
+    "address": { "line1": "STALE 555 Old St", "city": "Toronto", "postalCode": "M5V 1J5", "country": "CA" },
+    "govId": { "type": "PASSPORT", "number": "CA-PA112233", "expiresOn": "2027-08-30" },
+    "riskBand": "MEDIUM"
+  },
+  "_expectation": "NIGO ADDRESS_MISMATCH: human approves with edits → workflow resumes → completes."
+}

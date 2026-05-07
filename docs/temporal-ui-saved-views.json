@@ -1,0 +1,25 @@
+{
+  "_note": "Reference saved-view queries for the Temporal Web UI. Paste into the search bar at http://localhost:8233/namespaces/default/workflows.",
+  "views": [
+    {
+      "name": "Awaiting Human",
+      "query": "pendingHumanTask = true AND ExecutionStatus = \"Running\""
+    },
+    {
+      "name": "Failed last 24h",
+      "query": "ExecutionStatus = \"Failed\" AND CloseTime > \"now-24h\""
+    },
+    {
+      "name": "All KYC cases",
+      "query": "WorkflowType = \"kycRefreshWorkflow\""
+    },
+    {
+      "name": "Stuck in compensation",
+      "query": "kycStage = \"COMPENSATING\""
+    },
+    {
+      "name": "By case ID (template)",
+      "query": "caseId = \"KYC-001\""
+    }
+  ]
+}

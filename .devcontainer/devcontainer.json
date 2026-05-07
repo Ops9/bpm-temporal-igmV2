@@ -1,0 +1,49 @@
+{
+  "name": "bpm-temporal-igm",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:1-20-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers-contrib/features/pnpm:2": {
+      "version": "9.12.0"
+    }
+  },
+  "forwardPorts": [3000, 7233, 8233],
+  "portsAttributes": {
+    "3000": {
+      "label": "Inbox (HITL)",
+      "onAutoForward": "notify"
+    },
+    "7233": {
+      "label": "Temporal gRPC",
+      "onAutoForward": "silent"
+    },
+    "8233": {
+      "label": "Temporal UI",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "postAttachCommand": {
+    "stack": "pnpm dev"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "temporal-technologies.temporal-vscode",
+        "dbaeumer.vscode-eslint",
+        "bradlc.vscode-tailwindcss",
+        "esbenp.prettier-vscode"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "typescript.tsdk": "node_modules/typescript/lib"
+      }
+    }
+  },
+  "remoteEnv": {
+    "TEMPORAL_ADDRESS": "localhost:7233",
+    "TEMPORAL_NAMESPACE": "default",
+    "INBOX_PORT": "3000",
+    "AUDIT_LOG_PATH": "${containerWorkspaceFolder}/feedback/ledger.jsonl"
+  }
+}

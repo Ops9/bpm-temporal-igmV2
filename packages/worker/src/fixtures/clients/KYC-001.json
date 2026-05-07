@@ -1,0 +1,13 @@
+{
+  "caseId": "KYC-001",
+  "clientId": "C-1001",
+  "requestedBy": "advisor.alice@igm.example",
+  "reason": "ANNUAL_REFRESH",
+  "_profile": {
+    "legalName": "Alice Hayworth",
+    "address": { "line1": "12 Wellington Cres", "city": "Winnipeg", "postalCode": "R3M 0A1", "country": "CA" },
+    "govId": { "type": "DL", "number": "MB-A1234567", "expiresOn": "2029-04-12" },
+    "riskBand": "LOW"
+  },
+  "_expectation": "Happy path: clean profile, no NIGO, completes deterministically."
+}

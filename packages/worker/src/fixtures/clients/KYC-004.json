@@ -1,0 +1,13 @@
+{
+  "caseId": "KYC-004",
+  "clientId": "C-1004",
+  "requestedBy": "advisor.dani@igm.example",
+  "reason": "ANNUAL_REFRESH",
+  "_profile": {
+    "legalName": "Dana Okafor",
+    "address": { "line1": "421 Granville St", "city": "Vancouver", "postalCode": "V6C 1V6", "country": "CA" },
+    "govId": { "type": "DL", "number": "BC-D7654321", "expiresOn": "2028-02-15" },
+    "riskBand": "LOW"
+  },
+  "_expectation": "Transient lock failure on first 2 attempts; succeeds on attempt 3 → demonstrates retry policy + replay determinism."
+}

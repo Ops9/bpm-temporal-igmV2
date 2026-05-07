@@ -1,0 +1,13 @@
+{
+  "caseId": "KYC-003",
+  "clientId": "C-1003",
+  "requestedBy": "advisor.carla@igm.example",
+  "reason": "TRANSFER_IN",
+  "_profile": {
+    "legalName": "SANCTIONED Connor Mallory",
+    "address": { "line1": "9 Yonge St", "city": "Toronto", "postalCode": "M5E 1E5", "country": "CA" },
+    "govId": { "type": "PASSPORT", "number": "CA-PA998877", "expiresOn": "2026-12-01" },
+    "riskBand": "HIGH"
+  },
+  "_expectation": "NIGO SANCTIONS_HIT: human REJECTS → saga compensation runs → workflow ends Cancelled."
+}
