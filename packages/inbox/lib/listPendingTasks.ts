@@ -1,5 +1,5 @@
 import 'server-only';
-import { getTemporalClient } from './temporal.js';
+import { getTemporalClient } from './temporal';
 import type { HumanTaskPayload } from '@bpm/shared';
 
 export interface PendingTask {

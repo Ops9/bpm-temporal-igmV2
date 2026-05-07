@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import { randomUUID } from 'node:crypto';
-import { getTemporalClient } from '../../../../../lib/temporal.js';
+import { getTemporalClient } from '../../../../../lib/temporal';
 import { HumanDecisionSchema } from '@bpm/shared';
 
 export const dynamic = 'force-dynamic';

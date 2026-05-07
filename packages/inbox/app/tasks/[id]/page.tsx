@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { getTemporalClient } from '../../../lib/temporal.js';
-import { DecisionForm } from './DecisionForm.js';
+import { getTemporalClient } from '../../../lib/temporal';
+import { DecisionForm } from './DecisionForm';
 import type { HumanTaskPayload } from '@bpm/shared';
 
 export const dynamic = 'force-dynamic';

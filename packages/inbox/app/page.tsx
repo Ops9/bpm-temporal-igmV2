@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { listPendingTasks } from '../lib/listPendingTasks.js';
+import { listPendingTasks } from '../lib/listPendingTasks';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;

@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { listPendingTasks } from '../../../lib/listPendingTasks.js';
+import { listPendingTasks } from '../../../lib/listPendingTasks';
 
 export const dynamic = 'force-dynamic';
 
