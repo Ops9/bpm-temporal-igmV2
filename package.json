@@ -1,5 +1,5 @@
 {
-  "name": "bpm-temporal-igm",
+  "name": "bpm-temporal-igmV2",
   "version": "0.1.0",
   "private": true,
   "description": "Temporal-backed deterministic BPM engine + HITL inbox + monitoring (IGM KYC/NIGO demo)",

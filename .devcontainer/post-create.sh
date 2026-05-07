@@ -25,7 +25,7 @@ touch ./feedback/ledger.jsonl
 echo "==> [5/5] Done."
 cat <<'BANNER'
 
-  bpm-temporal-igm is ready.
+  bpm-temporal-igmV2 is ready.
 
   The "stack" task starts on attach (Temporal + Worker + Inbox concurrently).
   Once running, open the Codespaces "Ports" tab:

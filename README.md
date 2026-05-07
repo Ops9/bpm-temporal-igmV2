@@ -1,4 +1,4 @@
-# bpm-temporal-igm
+# bpm-temporal-igmV2
 
 Temporal-backed deterministic BPM engine with a Next.js HITL inbox and the bundled Temporal Web UI for monitoring. Demo scenario: **IGM KYC/NIGO refresh**.
 
